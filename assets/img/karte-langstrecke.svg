@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Ladeanzeige eines E-Autos bei Regen">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A2F66"/><stop offset="1" stop-color="#1D2150"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg1)"/>
+  <!-- Regen -->
+  <g stroke="#F7F5EF" stroke-width="3" opacity="0.25" stroke-linecap="round">
+    <path d="M60 40 l-18 50"/><path d="M170 20 l-18 50"/><path d="M300 60 l-18 50"/><path d="M430 25 l-18 50"/>
+    <path d="M560 55 l-18 50"/><path d="M690 30 l-18 50"/><path d="M760 80 l-18 50"/><path d="M110 160 l-18 50"/>
+    <path d="M380 140 l-18 50"/><path d="M640 170 l-18 50"/><path d="M240 220 l-18 50"/><path d="M520 230 l-18 50"/>
+  </g>
+  <!-- Display -->
+  <rect x="150" y="90" width="500" height="300" rx="24" fill="#0E1030" stroke="#F2C230" stroke-width="6"/>
+  <rect x="180" y="120" width="440" height="110" rx="14" fill="#1D2150"/>
+  <text x="400" y="205" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-weight="700" font-size="72" fill="#F2C230">43 %</text>
+  <rect x="180" y="250" width="440" height="110" rx="14" fill="#1D2150"/>
+  <text x="400" y="330" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-weight="700" font-size="56" fill="#F7F5EF">81,6 kW</text>
+  <!-- Ladebalken -->
+  <rect x="180" y="372" width="440" height="14" rx="7" fill="#2A2F66"/>
+  <rect x="180" y="372" width="189" height="14" rx="7" fill="#F2C230"/>
+  <!-- Blitz -->
+  <path d="M90 380 l-24 44 h18 l-10 40 34 -52 h-18 l14 -32 Z" fill="#F2C230"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="E-Auto bei Regen in der Dämmerung mit leuchtenden Rücklichtern">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1D2150"/><stop offset="1" stop-color="#2A2F66"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg5)"/>
+  <rect y="440" width="800" height="160" fill="#0E1030"/>
+  <!-- Regen und Reflexionen -->
+  <g stroke="#F7F5EF" stroke-width="3" opacity="0.22" stroke-linecap="round">
+    <path d="M80 40 l-20 56"/><path d="M220 20 l-20 56"/><path d="M360 60 l-20 56"/><path d="M520 30 l-20 56"/>
+    <path d="M660 70 l-20 56"/><path d="M750 30 l-20 56"/><path d="M150 180 l-20 56"/><path d="M450 190 l-20 56"/><path d="M620 170 l-20 56"/>
+  </g>
+  <ellipse cx="400" cy="500" rx="270" ry="20" fill="#000" opacity="0.4"/>
+  <ellipse cx="330" cy="520" rx="120" ry="10" fill="#E0533D" opacity="0.25"/>
+  <ellipse cx="500" cy="520" rx="120" ry="10" fill="#E0533D" opacity="0.25"/>
+  <!-- Auto Heckansicht -->
+  <g>
+    <path d="M230 470 C230 400 260 380 300 372 L330 320 C345 300 370 292 400 292 C430 292 455 300 470 320 L500 372 C540 380 570 400 570 470 L570 486 C570 494 564 500 556 500 L244 500 C236 500 230 494 230 486 Z" fill="#8A90B8"/>
+    <path d="M345 360 L365 312 L435 312 L455 360 Z" fill="#1D2150"/>
+    <!-- Rückleuchten -->
+    <rect x="246" y="396" width="86" height="18" rx="9" fill="#E0533D"/>
+    <rect x="468" y="396" width="86" height="18" rx="9" fill="#E0533D"/>
+    <rect x="246" y="396" width="86" height="18" rx="9" fill="#F2C230" opacity="0.25"/>
+    <!-- Kennzeichen-Schild -->
+    <rect x="352" y="420" width="96" height="40" rx="8" fill="#F7F5EF"/>
+    <text x="400" y="448" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-weight="700" font-size="22" fill="#1D2150">E-REKU</text>
+    <g>
+      <circle cx="310" cy="500" r="34" fill="#0E1030"/><circle cx="310" cy="500" r="16" fill="#2A2F66"/>
+      <circle cx="490" cy="500" r="34" fill="#0E1030"/><circle cx="490" cy="500" r="16" fill="#2A2F66"/>
+    </g>
+  </g>
+  <!-- Rekuperations-Pfeile -->
+  <g fill="none" stroke="#F2C230" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M120 300 H60 M78 282 L58 300 L78 318"/>
+    <path d="M680 340 H740 M722 322 L742 340 L722 358"/>
+    <path d="M120 380 H190 M172 362 L192 380 L172 398" opacity="0.6"/>
+  </g>
+  <path d="M120 240 l-22 40 h16 l-10 36 32 -48 h-16 l14 -28 Z" fill="#F2C230"/>
+</svg>

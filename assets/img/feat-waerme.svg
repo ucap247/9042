@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Vereiste Windschutzscheibe, warmes Licht im Innenraum">
+  <defs>
+    <linearGradient id="bg6" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2A2F66"/><stop offset="1" stop-color="#1D2150"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F2C230" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#F2C230" stop-opacity="0.15"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg6)"/>
+  <!-- Auto-Front, Scheibe im Bild -->
+  <path d="M60 600 L60 300 C60 180 200 90 400 90 C600 90 740 180 740 300 L740 600 Z" fill="#9AA1BC"/>
+  <path d="M110 560 L110 310 C110 210 230 140 400 140 C570 140 690 210 690 310 L690 560 Z" fill="url(#warm)" stroke="#0E1030" stroke-width="10"/>
+  <!-- Eisblumen auf der Scheibe -->
+  <g stroke="#F7F5EF" stroke-width="4" stroke-linecap="round" fill="none" opacity="0.85">
+    <path d="M180 200 v60 M150 215 l60 30 M210 215 l-60 30"/>
+    <path d="M620 190 v70 M585 210 l70 35 M655 210 l-70 35"/>
+    <path d="M400 160 v50 M375 178 l50 25 M425 178 l-50 25" opacity="0.7"/>
+    <path d="M260 320 v40 M240 332 l40 20 M280 332 l-40 20" opacity="0.6"/>
+    <path d="M540 330 v40 M520 342 l40 20 M560 342 l-40 20" opacity="0.6"/>
+  </g>
+  <g fill="#F7F5EF" opacity="0.8">
+    <circle cx="150" cy="120" r="4"/><circle cx="330" cy="100" r="3"/><circle cx="500" cy="120" r="4"/>
+    <circle cx="680" cy="110" r="3"/><circle cx="240" cy="80" r="3"/><circle cx="590" cy="70" r="4"/>
+    <circle cx="90" cy="260" r="3"/><circle cx="720" cy="280" r="3"/><circle cx="450" cy="60" r="3"/>
+  </g>
+  <!-- Wischer -->
+  <path d="M400 560 L560 300" stroke="#1D2150" stroke-width="14" stroke-linecap="round"/>
+  <path d="M560 300 L660 330" stroke="#1D2150" stroke-width="10" stroke-linecap="round"/>
+  <!-- Scheinwerfer -->
+  <ellipse cx="150" cy="420" rx="46" ry="26" fill="#F7F5EF"/>
+  <ellipse cx="650" cy="420" rx="46" ry="26" fill="#F7F5EF"/>
+</svg>
