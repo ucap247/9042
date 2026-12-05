@@ -1,6 +1,6 @@
-# 9042 — E-Wegweiser (static demo)
+# 9042 — capaul.com (static demo)
 
-A static HTML/CSS/JS demo landing page for an EV blog, designed in a Swedish road-sign style ("Vägskylt"): deep blue `#1D2150`, signal yellow `#F2C230`, off-white `#F7F5EF`, Sofia Sans / Sofia Sans Condensed / JetBrains Mono (Google Fonts), hard offset shadows, road-sign components, dark mode, and reduced-motion support.
+A static HTML/CSS/JS demo landing page for a teacher's personal site (English, history, timetabling), designed in a Swedish road-sign style ("Vägskylt"): deep blue `#1D2150`, signal yellow `#F2C230`, off-white `#F7F5EF`, Sofia Sans / Sofia Sans Condensed / JetBrains Mono (Google Fonts), hard offset shadows, road-sign components, dark mode, and reduced-motion support.
 
 All copy and all images are original placeholder content.
 

@@ -1,32 +1,66 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Rotes kompaktes Elektro-SUV mit offenen Türen">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Wochenplaner mit farbigen Unterrichtsblöcken und Uhr">
   <defs>
-    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+    <linearGradient id="bgC" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#F7F5EF"/><stop offset="1" stop-color="#EEEBE2"/>
     </linearGradient>
-    <linearGradient id="red" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#D84A3A"/><stop offset="1" stop-color="#A32E24"/>
-    </linearGradient>
   </defs>
-  <rect width="800" height="500" fill="url(#bg3)"/>
-  <rect y="380" width="800" height="120" fill="#DDD8CB"/>
-  <ellipse cx="400" cy="420" rx="300" ry="22" fill="#1D2150" opacity="0.12"/>
-  <!-- Auto -->
+  <rect width="800" height="500" fill="url(#bgC)"/>
+  <circle cx="400" cy="250" r="215" fill="#1D2150" opacity="0.06"/>
+
+  <!-- Planer-Tafel -->
+  <ellipse cx="390" cy="452" rx="290" ry="20" fill="#1D2150" opacity="0.12"/>
+  <rect x="100" y="80" width="580" height="350" rx="18" fill="#1D2150"/>
+  <rect x="100" y="80" width="580" height="58" rx="18" fill="#2A2F66"/>
+  <rect x="100" y="120" width="580" height="18" fill="#2A2F66"/>
+  <!-- Wochentage -->
+  <g font-family="'JetBrains Mono', monospace" font-weight="700" font-size="20" fill="#F7F5EF" text-anchor="middle">
+    <text x="152" y="118">MO</text><text x="256" y="118">DI</text><text x="360" y="118">MI</text>
+    <text x="464" y="118">DO</text><text x="568" y="118">FR</text>
+  </g>
+  <!-- Raster mit farbigen Blöcken -->
   <g>
-    <path d="M140 380 C140 340 170 330 210 326 L240 280 C252 266 272 258 300 256 L470 254 C510 254 540 268 562 292 L610 322 C660 330 690 344 692 376 L692 388 C692 396 686 402 678 402 L152 402 C144 402 140 396 140 388 Z" fill="url(#red)"/>
-    <path d="M262 318 L288 274 L452 272 L452 318 Z" fill="#1D2150"/>
-    <path d="M468 272 L516 278 C534 286 548 298 558 314 L468 318 Z" fill="#1D2150" opacity="0.9"/>
-    <rect x="456" y="276" width="8" height="42" fill="#A32E24"/>
-    <!-- offene Türen (aufgeklappt als Linien) -->
-    <path d="M300 318 L250 250" stroke="#A32E24" stroke-width="10" stroke-linecap="round"/>
-    <path d="M430 318 L500 244" stroke="#A32E24" stroke-width="10" stroke-linecap="round"/>
-    <!-- Heckklappe offen -->
-    <path d="M680 330 L740 240" stroke="#A32E24" stroke-width="12" stroke-linecap="round"/>
-    <rect x="144" y="360" width="544" height="7" rx="3.5" fill="#F2C230"/>
-    <g>
-      <circle cx="250" cy="402" r="38" fill="#0E1030"/><circle cx="250" cy="402" r="20" fill="#2A2F66"/><circle cx="250" cy="402" r="8" fill="#F2C230"/>
-      <circle cx="580" cy="402" r="38" fill="#0E1030"/><circle cx="580" cy="402" r="20" fill="#2A2F66"/><circle cx="580" cy="402" r="8" fill="#F2C230"/>
+    <rect x="120" y="156" width="96" height="56" rx="8" fill="#2A2F66"/>
+    <rect x="224" y="156" width="96" height="56" rx="8" fill="#F2C230"/>
+    <rect x="328" y="156" width="96" height="56" rx="8" fill="#2A2F66"/>
+    <rect x="432" y="156" width="96" height="56" rx="8" fill="#4A5199"/>
+    <rect x="536" y="156" width="96" height="56" rx="8" fill="#2A2F66"/>
+
+    <rect x="120" y="224" width="96" height="56" rx="8" fill="#4A5199"/>
+    <rect x="224" y="224" width="96" height="56" rx="8" fill="#2A2F66"/>
+    <rect x="328" y="224" width="96" height="56" rx="8" fill="#F2C230"/>
+    <rect x="432" y="224" width="96" height="56" rx="8" fill="#2A2F66"/>
+    <rect x="536" y="224" width="96" height="56" rx="8" fill="#4A5199"/>
+
+    <rect x="120" y="292" width="96" height="56" rx="8" fill="#2A2F66"/>
+    <rect x="224" y="292" width="96" height="56" rx="8" fill="#4A5199"/>
+    <rect x="328" y="292" width="96" height="56" rx="8" fill="#2A2F66"/>
+    <rect x="432" y="292" width="96" height="56" rx="8" fill="#F2C230"/>
+    <rect x="536" y="292" width="96" height="56" rx="8" fill="#2A2F66"/>
+
+    <rect x="120" y="360" width="96" height="56" rx="8" fill="#F7F5EF"/>
+    <rect x="224" y="360" width="96" height="56" rx="8" fill="#2A2F66"/>
+    <rect x="328" y="360" width="96" height="56" rx="8" fill="#4A5199"/>
+    <rect x="432" y="360" width="96" height="56" rx="8" fill="#2A2F66"/>
+    <rect x="536" y="360" width="96" height="56" rx="8" fill="#F2C230"/>
+  </g>
+
+  <!-- Uhr -->
+  <g>
+    <circle cx="680" cy="110" r="58" fill="#F7F5EF" stroke="#1D2150" stroke-width="9"/>
+    <line x1="680" y1="110" x2="680" y2="72" stroke="#F2C230" stroke-width="7" stroke-linecap="round"/>
+    <line x1="680" y1="110" x2="708" y2="124" stroke="#1D2150" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="680" cy="110" r="6" fill="#1D2150"/>
+    <g stroke="#1D2150" stroke-width="4" stroke-linecap="round">
+      <line x1="680" y1="62" x2="680" y2="70"/><line x1="680" y1="150" x2="680" y2="158"/>
+      <line x1="632" y1="110" x2="640" y2="110"/><line x1="720" y1="110" x2="728" y2="110"/>
     </g>
-    <rect x="142" y="340" width="10" height="22" rx="4" fill="#F7F5EF"/>
-    <rect x="686" y="340" width="8" height="20" rx="4" fill="#F2C230"/>
+  </g>
+
+  <!-- Bleistift unten links -->
+  <g transform="rotate(14 150 450)">
+    <rect x="70" y="440" width="130" height="20" rx="4" fill="#F2C230"/>
+    <path d="M200 440 L232 450 L200 460 Z" fill="#F7F5EF"/>
+    <path d="M222 446.5 L232 450 L222 453.5 Z" fill="#1D2150"/>
+    <rect x="58" y="440" width="14" height="20" rx="4" fill="#4A5199"/>
   </g>
 </svg>

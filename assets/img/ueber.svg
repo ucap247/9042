@@ -1,32 +1,126 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" role="img" aria-label="Person zeigt auf ein gerahmtes Logo an einer blauen Wand">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" role="img" aria-label="Arbeitszimmer mit grossem Bücherregal, Schreibtisch, aufgeschlagenem Buch, Lampe und Pflanze">
   <defs>
     <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#2A2F66"/><stop offset="1" stop-color="#1D2150"/>
+      <stop offset="0" stop-color="#2A2F66"/>
+      <stop offset="1" stop-color="#1D2150"/>
     </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#15183B"/>
+      <stop offset="1" stop-color="#0E1030"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F2C230" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#F2C230" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="1440" height="960" fill="url(#wall)"/>
-  <rect y="760" width="1440" height="200" fill="#121538"/>
-  <!-- gerahmtes Logo an der Wand -->
+
+  <rect width="1440" height="760" fill="url(#wall)"/>
+  <rect y="760" width="1440" height="200" fill="url(#floor)"/>
+
+  <!-- Hängelampe -->
+  <line x1="720" y1="0" x2="720" y2="80" stroke="#0E1030" stroke-width="6"/>
+  <path d="M664 80 L776 80 L800 140 L640 140 Z" fill="#F2C230"/>
+  <circle cx="720" cy="162" r="160" fill="url(#glow)"/>
+  <circle cx="720" cy="148" r="15" fill="#F7F5EF"/>
+
+  <!-- Bücherregal -->
   <g>
-    <rect x="880" y="180" width="360" height="360" rx="24" fill="#F2C230"/>
-    <rect x="908" y="208" width="304" height="304" rx="16" fill="#1D2150"/>
-    <path d="M960 360 H1160 M1090 290 L1160 360 L1090 430" fill="none" stroke="#F2C230" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
-  </g>
-  <!-- Pflanze -->
-  <g>
-    <rect x="120" y="700" width="120" height="140" rx="14" fill="#F2C230"/>
-    <g fill="#3E7C4F">
-      <ellipse cx="180" cy="640" rx="26" ry="70"/>
-      <ellipse cx="140" cy="670" rx="20" ry="55" transform="rotate(-25 140 670)"/>
-      <ellipse cx="220" cy="670" rx="20" ry="55" transform="rotate(25 220 670)"/>
+    <rect x="110" y="130" width="880" height="420" rx="16" fill="#0E1030"/>
+    <rect x="134" y="154" width="832" height="104" fill="#2A2F66"/>
+    <rect x="134" y="278" width="832" height="104" fill="#2A2F66"/>
+    <rect x="134" y="402" width="832" height="104" fill="#2A2F66"/>
+    <!-- Bücher Reihe 1 -->
+    <g>
+      <rect x="152" y="164" width="30" height="94" fill="#F2C230"/><rect x="188" y="174" width="24" height="84" fill="#F7F5EF"/>
+      <rect x="218" y="160" width="34" height="98" fill="#4A5199"/><rect x="258" y="178" width="22" height="80" fill="#F2C230"/>
+      <rect x="286" y="168" width="26" height="90" fill="#8A90B8"/><rect x="318" y="172" width="28" height="86" fill="#F7F5EF"/>
+      <rect x="352" y="162" width="24" height="96" fill="#4A5199"/><rect x="382" y="176" width="30" height="82" fill="#F2C230"/>
+      <rect x="418" y="166" width="26" height="92" fill="#F7F5EF"/><rect x="450" y="172" width="24" height="86" fill="#8A90B8"/>
+      <rect x="560" y="164" width="30" height="94" fill="#F2C230"/><rect x="596" y="176" width="24" height="82" fill="#4A5199"/>
+      <rect x="626" y="168" width="28" height="90" fill="#F7F5EF"/><rect x="660" y="174" width="26" height="84" fill="#F2C230"/>
+      <rect x="692" y="162" width="32" height="96" fill="#8A90B8"/><rect x="730" y="178" width="22" height="80" fill="#F7F5EF"/>
+      <rect x="760" y="168" width="28" height="90" fill="#4A5199"/><rect x="794" y="172" width="26" height="86" fill="#F2C230"/>
+      <rect x="826" y="164" width="30" height="94" fill="#F7F5EF"/>
+      <!-- Globus auf Regal -->
+      <circle cx="500" cy="216" r="42" fill="#4A5199" stroke="#1D2150" stroke-width="5"/>
+      <path d="M478 200 C492 192 512 194 520 208 C528 220 518 236 502 236 C488 236 476 224 478 212 Z" fill="#F2C230"/>
+    </g>
+    <!-- Bücher Reihe 2 -->
+    <g>
+      <rect x="152" y="288" width="26" height="94" fill="#F7F5EF"/><rect x="184" y="296" width="30" height="86" fill="#F2C230"/>
+      <rect x="220" y="290" width="24" height="92" fill="#8A90B8"/><rect x="250" y="300" width="28" height="82" fill="#4A5199"/>
+      <rect x="284" y="294" width="26" height="88" fill="#F7F5EF"/><rect x="316" y="288" width="30" height="94" fill="#F2C230"/>
+      <rect x="580" y="292" width="28" height="90" fill="#4A5199"/><rect x="614" y="300" width="24" height="82" fill="#F7F5EF"/>
+      <rect x="644" y="294" width="30" height="88" fill="#F2C230"/><rect x="680" y="298" width="24" height="84" fill="#8A90B8"/>
+      <rect x="710" y="290" width="28" height="92" fill="#F7F5EF"/><rect x="744" y="296" width="26" height="86" fill="#4A5199"/>
+      <rect x="776" y="292" width="30" height="90" fill="#F2C230"/><rect x="812" y="300" width="24" height="82" fill="#F7F5EF"/>
+      <rect x="842" y="294" width="28" height="88" fill="#8A90B8"/>
+      <!-- Pflanze auf Regal -->
+      <rect x="420" y="330" width="56" height="52" rx="8" fill="#F2C230"/>
+      <ellipse cx="448" cy="312" rx="12" ry="24" fill="#4A5199"/>
+      <ellipse cx="430" cy="322" rx="9" ry="18" fill="#1D2150" transform="rotate(-22 430 322)"/>
+      <ellipse cx="466" cy="322" rx="9" ry="18" fill="#1D2150" transform="rotate(22 466 322)"/>
+    </g>
+    <!-- Bücher Reihe 3 -->
+    <g>
+      <rect x="152" y="412" width="30" height="94" fill="#F2C230"/><rect x="188" y="420" width="24" height="86" fill="#4A5199"/>
+      <rect x="218" y="414" width="32" height="92" fill="#F7F5EF"/><rect x="256" y="424" width="24" height="82" fill="#F2C230"/>
+      <rect x="286" y="418" width="28" height="88" fill="#8A90B8"/><rect x="320" y="412" width="26" height="94" fill="#F7F5EF"/>
+      <rect x="560" y="416" width="28" height="90" fill="#F2C230"/><rect x="594" y="424" width="26" height="82" fill="#F7F5EF"/>
+      <rect x="626" y="418" width="30" height="88" fill="#4A5199"/><rect x="662" y="422" width="24" height="84" fill="#F2C230"/>
+      <rect x="692" y="414" width="28" height="92" fill="#8A90B8"/><rect x="726" y="420" width="26" height="86" fill="#F7F5EF"/>
+      <rect x="758" y="416" width="30" height="90" fill="#4A5199"/><rect x="794" y="422" width="24" height="84" fill="#F2C230"/>
+      <rect x="824" y="418" width="28" height="88" fill="#F7F5EF"/><rect x="858" y="424" width="26" height="82" fill="#8A90B8"/>
+      <!-- Stapel liegender Bücher -->
+      <rect x="380" y="486" width="150" height="20" rx="6" fill="#1D2150"/>
+      <rect x="392" y="466" width="130" height="20" rx="6" fill="#F2C230"/>
+      <rect x="400" y="446" width="112" height="20" rx="6" fill="#4A5199"/>
     </g>
   </g>
-  <!-- Person-Silhouette, zeigt auf das Bild -->
-  <g fill="#0E1030">
-    <circle cx="560" cy="420" r="52"/>
-    <path d="M480 960 C480 700 640 700 640 960 Z"/>
-    <path d="M610 600 L860 380 L880 410 L640 630 Z"/>
+
+  <!-- Gerahmtes Bild rechts -->
+  <g>
+    <rect x="1060" y="170" width="260" height="320" rx="18" fill="#F2C230"/>
+    <rect x="1084" y="194" width="212" height="272" rx="10" fill="#F7F5EF"/>
+    <circle cx="1190" cy="270" r="34" fill="#F2C230"/>
+    <path d="M1084 466 L1160 360 L1210 420 L1250 380 L1296 466 Z" fill="#4A5199"/>
+    <path d="M1084 466 L1140 400 L1180 440 L1220 410 L1296 466 Z" fill="#1D2150" opacity="0.85"/>
   </g>
-  <!-- gelber Lichtfleck -->
-  <ellipse cx="1060" cy="600" rx="180" ry="24" fill="#F2C230" opacity="0.12"/>
+
+  <!-- Schreibtisch -->
+  <ellipse cx="720" cy="880" rx="480" ry="30" fill="#000" opacity="0.35"/>
+  <rect x="240" y="740" width="960" height="28" rx="9" fill="#8A90B8"/>
+  <rect x="280" y="768" width="26" height="130" fill="#4A5199"/>
+  <rect x="1134" y="768" width="26" height="130" fill="#4A5199"/>
+
+  <!-- Aufgeschlagenes Buch auf dem Schreibtisch -->
+  <g>
+    <path d="M720 690 C660 662 580 662 530 684 L530 736 C580 714 660 714 720 742 Z" fill="#1D2150"/>
+    <path d="M720 690 C780 662 860 662 910 684 L910 736 C860 714 780 714 720 742 Z" fill="#1D2150"/>
+    <path d="M720 680 C662 654 584 654 538 674 L538 722 C584 702 662 702 720 728 Z" fill="#F7F5EF"/>
+    <path d="M720 680 C778 654 856 654 902 674 L902 722 C856 702 778 702 720 728 Z" fill="#F7F5EF"/>
+    <g fill="#8A90B8">
+      <rect x="566" y="690" width="120" height="8" rx="4"/>
+      <rect x="566" y="708" width="100" height="8" rx="4"/>
+      <rect x="754" y="690" width="116" height="8" rx="4"/>
+      <rect x="754" y="708" width="96" height="8" rx="4"/>
+    </g>
+  </g>
+
+  <!-- Schreibtischlampe links -->
+  <g>
+    <rect x="300" y="726" width="70" height="14" rx="7" fill="#1D2150"/>
+    <line x1="335" y1="726" x2="360" y2="650" stroke="#1D2150" stroke-width="10" stroke-linecap="round"/>
+    <path d="M340 620 L410 640 L396 684 L326 664 Z" fill="#F2C230" stroke="#1D2150" stroke-width="5"/>
+    <circle cx="380" cy="682" r="70" fill="url(#glow)"/>
+  </g>
+
+  <!-- Pflanze rechts -->
+  <g>
+    <path d="M1060 800 L1140 800 L1128 898 L1072 898 Z" fill="#F2C230"/>
+    <path d="M1100 800 C1100 764 1100 736 1100 706" stroke="#4A5199" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <ellipse cx="1100" cy="696" rx="17" ry="26" fill="#4A5199"/>
+    <path d="M1098 772 C1070 752 1044 744 1022 742 C1048 732 1082 746 1102 766 Z" fill="#1D2150"/>
+    <path d="M1102 778 C1130 758 1156 750 1178 748 C1154 738 1120 752 1100 772 Z" fill="#4A5199"/>
+  </g>
 </svg>
