@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Sanduhr mit gelbem Sand neben einer alten Schriftrolle mit Siegel">
+  <defs>
+    <linearGradient id="bgE" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7F5EF"/><stop offset="1" stop-color="#EEEBE2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bgE)"/>
+  <circle cx="400" cy="300" r="250" fill="#1D2150" opacity="0.06"/>
+  <ellipse cx="400" cy="530" rx="300" ry="22" fill="#1D2150" opacity="0.12"/>
+
+  <!-- Sanduhr -->
+  <g>
+    <rect x="180" y="130" width="240" height="20" rx="8" fill="#1D2150"/>
+    <rect x="180" y="470" width="240" height="20" rx="8" fill="#1D2150"/>
+    <rect x="192" y="150" width="14" height="320" fill="#1D2150"/>
+    <rect x="394" y="150" width="14" height="320" fill="#1D2150"/>
+    <!-- Glas oben -->
+    <path d="M212 150 H388 C388 240 342 272 300 300 C258 272 212 240 212 150 Z" fill="#F7F5EF" opacity="0.85" stroke="#1D2150" stroke-width="6"/>
+    <!-- Glas unten -->
+    <path d="M212 470 H388 C388 380 342 348 300 320 C258 348 212 380 212 470 Z" fill="#F7F5EF" opacity="0.85" stroke="#1D2150" stroke-width="6"/>
+    <!-- Sand oben -->
+    <path d="M236 186 H364 C360 244 330 268 300 292 C270 268 240 244 236 186 Z" fill="#F2C230"/>
+    <!-- Sandstrahl -->
+    <rect x="297" y="300" width="6" height="86" fill="#F2C230"/>
+    <!-- Sandhaufen unten -->
+    <path d="M244 470 C254 428 280 406 300 404 C320 406 346 428 356 470 Z" fill="#F2C230"/>
+  </g>
+
+  <!-- Schriftrolle -->
+  <g>
+    <rect x="470" y="200" width="230" height="270" rx="10" fill="#F7F5EF" stroke="#8A90B8" stroke-width="4"/>
+    <rect x="458" y="188" width="254" height="26" rx="13" fill="#EEEBE2" stroke="#1D2150" stroke-width="4"/>
+    <rect x="458" y="458" width="254" height="26" rx="13" fill="#EEEBE2" stroke="#1D2150" stroke-width="4"/>
+    <g fill="#8A90B8">
+      <rect x="494" y="240" width="180" height="10" rx="5"/>
+      <rect x="494" y="268" width="160" height="10" rx="5"/>
+      <rect x="494" y="296" width="172" height="10" rx="5"/>
+      <rect x="494" y="324" width="140" height="10" rx="5"/>
+      <rect x="494" y="352" width="166" height="10" rx="5"/>
+      <rect x="494" y="380" width="120" height="10" rx="5"/>
+    </g>
+    <!-- Siegel -->
+    <circle cx="640" cy="430" r="24" fill="#F2C230" stroke="#1D2150" stroke-width="4"/>
+    <path d="M630 430 l7 8 14 -16" fill="none" stroke="#1D2150" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Feder unten links -->
+  <g transform="rotate(-24 150 520)">
+    <path d="M60 520 C90 470 150 440 210 436 C180 470 130 505 78 528 Z" fill="#F7F5EF" stroke="#1D2150" stroke-width="4"/>
+    <line x1="78" y1="522" x2="196" y2="446" stroke="#1D2150" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="70" cy="526" r="10" fill="#1D2150"/>
+  </g>
+</svg>

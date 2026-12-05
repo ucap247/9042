@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Stapel alter geschichtlicher Bücher mit Lesezeichen und Lesebrille">
+  <defs>
+    <linearGradient id="bgA" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7F5EF"/><stop offset="1" stop-color="#EEEBE2"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgA)"/>
+  <circle cx="400" cy="250" r="215" fill="#1D2150" opacity="0.06"/>
+  <ellipse cx="400" cy="428" rx="270" ry="24" fill="#1D2150" opacity="0.12"/>
+
+  <!-- Stapel alter Bücher -->
+  <g>
+    <rect x="215" y="368" width="370" height="54" rx="8" fill="#1D2150"/>
+    <rect x="231" y="380" width="338" height="10" rx="5" fill="#F7F5EF" opacity="0.9"/>
+    <rect x="238" y="318" width="336" height="50" rx="8" fill="#4A5199"/>
+    <rect x="254" y="329" width="304" height="9" rx="4.5" fill="#F7F5EF" opacity="0.85"/>
+    <rect x="224" y="268" width="360" height="50" rx="8" fill="#F2C230"/>
+    <rect x="240" y="279" width="328" height="9" rx="4.5" fill="#1D2150" opacity="0.25"/>
+    <rect x="252" y="220" width="308" height="48" rx="8" fill="#F7F5EF" stroke="#1D2150" stroke-width="4"/>
+    <rect x="276" y="238" width="180" height="12" rx="6" fill="#1D2150"/>
+    <!-- Lesezeichen-Ribbon -->
+    <path d="M500 268 L500 372 L522 352 L544 372 L544 268 Z" fill="#1D2150"/>
+  </g>
+
+  <!-- Lesebrille auf dem obersten Buch -->
+  <g fill="none" stroke="#1D2150" stroke-width="7" stroke-linecap="round">
+    <circle cx="330" cy="204" r="24" fill="#F2C230" fill-opacity="0.35"/>
+    <circle cx="398" cy="204" r="24" fill="#F2C230" fill-opacity="0.35"/>
+    <path d="M354 204 H374"/>
+    <path d="M306 198 L282 188"/>
+    <path d="M422 198 L446 188"/>
+  </g>
+
+  <!-- Schwebende Funken / Zeichen der Zeit -->
+  <g fill="#F2C230">
+    <path d="M150 150 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6 Z"/>
+    <path d="M650 130 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5 Z" opacity="0.8"/>
+    <circle cx="680" cy="300" r="6"/>
+    <circle cx="120" cy="310" r="6" opacity="0.8"/>
+  </g>
+</svg>

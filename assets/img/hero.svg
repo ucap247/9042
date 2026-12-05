@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 960" role="img" aria-label="Lehrperson erklärt an einer Wandtafel ein Kreis- und Balkendiagramm im Klassenzimmer">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1D2150"/>
+      <stop offset="1" stop-color="#2A2F66"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#15183B"/>
+      <stop offset="1" stop-color="#0E1030"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#F2C230" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#F2C230" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#wall)"/>
+  <rect y="720" width="1280" height="240" fill="url(#floor)"/>
+
+  <!-- Fenster mit Abendhimmel -->
+  <g>
+    <rect x="990" y="110" width="210" height="290" rx="12" fill="#0E1030"/>
+    <rect x="1006" y="126" width="178" height="258" rx="8" fill="#3A4080"/>
+    <circle cx="1085" cy="205" r="32" fill="#F2C230"/>
+    <g fill="#F7F5EF" opacity="0.8">
+      <circle cx="1040" cy="165" r="2.5"/><circle cx="1150" cy="155" r="2"/>
+      <circle cx="1045" cy="330" r="2"/><circle cx="1155" cy="345" r="2.5"/>
+    </g>
+    <rect x="1092" y="126" width="6" height="258" fill="#0E1030"/>
+    <rect x="1006" y="248" width="178" height="6" fill="#0E1030"/>
+  </g>
+
+  <!-- Hängelampe -->
+  <line x1="420" y1="0" x2="420" y2="92" stroke="#0E1030" stroke-width="6"/>
+  <path d="M368 92 L472 92 L494 148 L346 148 Z" fill="#F2C230"/>
+  <circle cx="420" cy="168" r="150" fill="url(#glow)"/>
+  <circle cx="420" cy="156" r="15" fill="#F7F5EF"/>
+
+  <!-- Wandtafel -->
+  <rect x="110" y="170" width="810" height="480" rx="20" fill="#F2C230"/>
+  <rect x="128" y="188" width="774" height="444" rx="12" fill="#F7F5EF"/>
+  <rect x="190" y="650" width="16" height="90" fill="#8A90B8"/>
+  <rect x="842" y="650" width="16" height="90" fill="#8A90B8"/>
+
+  <!-- Tafelanschrift -->
+  <rect x="170" y="232" width="330" height="26" rx="13" fill="#1D2150"/>
+  <rect x="170" y="290" width="500" height="12" rx="6" fill="#8A90B8"/>
+  <rect x="170" y="318" width="450" height="12" rx="6" fill="#8A90B8"/>
+  <rect x="170" y="346" width="480" height="12" rx="6" fill="#8A90B8"/>
+  <rect x="170" y="374" width="360" height="12" rx="6" fill="#8A90B8"/>
+
+  <!-- Kreisdiagramm -->
+  <circle cx="730" cy="300" r="60" fill="none" stroke="#1D2150" stroke-width="10"/>
+  <path d="M730 300 L730 240 A60 60 0 0 1 782 322 Z" fill="#F2C230"/>
+  <circle cx="730" cy="300" r="10" fill="#1D2150"/>
+
+  <!-- Balkendiagramm -->
+  <g>
+    <line x1="560" y1="566" x2="860" y2="566" stroke="#1D2150" stroke-width="6" stroke-linecap="round"/>
+    <line x1="560" y1="446" x2="560" y2="566" stroke="#1D2150" stroke-width="6" stroke-linecap="round"/>
+    <rect x="592" y="508" width="40" height="58" fill="#4A5199"/>
+    <rect x="652" y="478" width="40" height="88" fill="#F2C230"/>
+    <rect x="712" y="496" width="40" height="70" fill="#4A5199"/>
+    <rect x="772" y="456" width="40" height="110" fill="#1D2150"/>
+  </g>
+
+  <!-- Lehrperson mit Zeigestock -->
+  <g fill="#0E1030">
+    <circle cx="1010" cy="420" r="30"/>
+    <path d="M982 452 C982 438 1038 438 1038 452 L1050 720 L1024 720 L1020 600 L1000 600 L996 720 L970 720 Z"/>
+    <path d="M990 470 L898 428 L892 442 L984 486 Z"/>
+  </g>
+  <line x1="898" y1="435" x2="812" y2="468" stroke="#F2C230" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- Schreibtisch im Vordergrund -->
+  <ellipse cx="330" cy="902" rx="330" ry="28" fill="#000" opacity="0.35"/>
+  <rect x="60" y="790" width="540" height="26" rx="8" fill="#8A90B8"/>
+  <rect x="90" y="816" width="22" height="100" fill="#4A5199"/>
+  <rect x="548" y="816" width="22" height="100" fill="#4A5199"/>
+  <!-- Bücherstapel -->
+  <rect x="110" y="752" width="180" height="38" rx="6" fill="#1D2150"/>
+  <rect x="118" y="760" width="164" height="8" rx="4" fill="#F7F5EF" opacity="0.85"/>
+  <rect x="122" y="716" width="160" height="36" rx="6" fill="#F2C230"/>
+  <rect x="130" y="724" width="140" height="8" rx="4" fill="#1D2150" opacity="0.25"/>
+  <rect x="130" y="682" width="140" height="34" rx="6" fill="#4A5199"/>
+  <!-- Apfel -->
+  <circle cx="352" cy="764" r="25" fill="#F2C230"/>
+  <path d="M352 740 C354 730 362 724 370 722" stroke="#1D2150" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M354 732 C368 724 378 730 380 740 C368 746 358 742 354 732 Z" fill="#4A5199"/>
+  <!-- Tasse -->
+  <rect x="452" y="744" width="56" height="46" rx="8" fill="#F7F5EF"/>
+  <path d="M508 756 C528 756 528 782 508 782" fill="none" stroke="#F7F5EF" stroke-width="8"/>
+
+  <!-- Pflanze rechts -->
+  <g>
+    <path d="M1128 832 L1212 832 L1200 922 L1140 922 Z" fill="#F2C230"/>
+    <path d="M1170 832 C1170 792 1170 762 1170 732" stroke="#4A5199" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <ellipse cx="1170" cy="724" rx="16" ry="24" fill="#4A5199"/>
+    <path d="M1168 800 C1140 780 1115 770 1092 766 C1118 758 1152 772 1172 792 Z" fill="#1D2150"/>
+    <path d="M1172 806 C1200 786 1224 778 1246 776 C1222 766 1190 780 1170 800 Z" fill="#4A5199"/>
+  </g>
+</svg>
