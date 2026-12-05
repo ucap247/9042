@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>capaul.com | Englisch, Geschichte und Stundenplanung</title>
+    <link>https://example.com/</link>
+    <description>Notizen aus dem Klassenzimmer: Englisch, Geschichte und Stundenplanung an der Kantonsschule am Burggraben St. Gallen.</description>
+    <language>de-DE</language>
+    <lastBuildDate>Sat, 28 Nov 2026 18:00:00 +0100</lastBuildDate>
+    <item>
+      <title>Quellenkritik im Geschichtsunterricht</title>
+      <link>https://example.com/beitraege/quellenkritik-im-geschichtsunterricht.html</link>
+      <guid isPermaLink="true">https://example.com/beitraege/quellenkritik-im-geschichtsunterricht.html</guid>
+      <pubDate>Sat, 28 Nov 2026 09:00:00 +0100</pubDate>
+      <description>Wie Schülerinnen und Schüler lernen, historische Quellen zu lesen, einzuordnen und kritisch zu hinterfragen.</description>
+    </item>
+    <item>
+      <title>Irregular Verbs ohne Angst</title>
+      <link>https://example.com/beitraege/irregular-verbs-ohne-angst.html</link>
+      <guid isPermaLink="true">https://example.com/beitraege/irregular-verbs-ohne-angst.html</guid>
+      <pubDate>Wed, 25 Nov 2026 09:00:00 +0100</pubDate>
+      <description>Unregelmässige englische Verben lernen, ohne bloss auswendig zu pauken: mit Mustern, Beispielen und etwas Humor.</description>
+    </item>
+    <item>
+      <title>Mein Stundenplan in einer Woche</title>
+      <link>https://example.com/beitraege/stundenplan-erstellen.html</link>
+      <guid isPermaLink="true">https://example.com/beitraege/stundenplan-erstellen.html</guid>
+      <pubDate>Sat, 22 Nov 2026 09:00:00 +0100</pubDate>
+      <description>Jedes Semester erstelle ich Stundenpläne für rund 64 Klassen und 200 Lehrkräfte – so gelingt der Überblick.</description>
+    </item>
+    <item>
+      <title>Lernen mit Globus und Buch</title>
+      <link>https://example.com/beitraege/lernen-mit-globus-und-buch.html</link>
+      <guid isPermaLink="true">https://example.com/beitraege/lernen-mit-globus-und-buch.html</guid>
+      <pubDate>Wed, 19 Nov 2026 09:00:00 +0100</pubDate>
+      <description>Wie ich analoge und digitale Materialien kombiniere, damit Stoff im Englisch- und Geschichtsunterricht hängen bleibt.</description>
+    </item>
+    <item>
+      <title>Die Zeitleiste macht Geschichte greifbar</title>
+      <link>https://example.com/beitraege/zeitleiste-im-geschichtsunterricht.html</link>
+      <guid isPermaLink="true">https://example.com/beitraege/zeitleiste-im-geschichtsunterricht.html</guid>
+      <pubDate>Sat, 15 Nov 2026 09:00:00 +0100</pubDate>
+      <description>Wie eine einfache Zeitleiste Epochen, Ereignisse und ihre Ursachen im Geschichtsunterricht sichtbar macht.</description>
+    </item>
+    <item>
+      <title>Wortschatz, der bleibt</title>
+      <link>https://example.com/beitraege/wortschatz-nachhaltig-lernen.html</link>
+      <guid isPermaLink="true">https://example.com/beitraege/wortschatz-nachhaltig-lernen.html</guid>
+      <pubDate>Wed, 12 Nov 2026 09:00:00 +0100</pubDate>
+      <description>Mit welchen Methoden englische Vokabeln wirklich hängen bleiben – jenseits von sturem Auswendiglernen.</description>
+    </item>
+  </channel>
+</rss>

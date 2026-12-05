@@ -262,7 +262,7 @@ h2.titel {
 /* ---------- Wegweiser: drei kompakte Schilder ---------- */
 section[aria-labelledby="ww-titel"] { padding-top: 72px; padding-bottom: 88px; }
 .ziele { list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
-.ziel a {
+.ziel a, .ziel .ziel-inhalt {
   display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: start; height: 100%;
   padding: 20px;
   background: var(--se-flaeche); border: 3px solid var(--se-rahmen); border-radius: var(--se-radius-schild);
@@ -364,6 +364,26 @@ section[aria-labelledby="ww-titel"] { padding-top: 72px; padding-bottom: 88px; }
 }
 .foot-legal nav { display: flex; gap: 20px; }
 .foot-legal a:hover { color: var(--se-gelb); }
+
+/* ---------- Innenseiten: Kopf, Artikel, Listen ---------- */
+.inhalt { padding-top: 64px; }
+.inhalt > .skylt-kopf { margin-bottom: 28px; }
+.inhalt h1 { font-family: var(--se-font-condensed); max-width: 22ch; }
+.inhalt .lead { margin-top: 22px; font-size: clamp(19px, 1.7vw, 22px); line-height: 1.5; color: var(--se-text-2); max-width: 62ch; }
+.inhalt .meta-zeile { margin-top: 24px; }
+.artikel { margin-top: 48px; max-width: 70ch; }
+.artikel > p { margin-top: 1.1em; }
+.artikel > p:first-child { margin-top: 0; }
+.artikel h2 { margin-top: 1.8em; font-size: clamp(24px, 2.6vw, 32px); }
+.artikel h3 { margin-top: 1.6em; }
+.artikel ul, .artikel ol { margin: 1.1em 0 0 0.4em; padding-left: 1.2em; list-style: revert; }
+.artikel li + li { margin-top: 0.5em; }
+.artikel-bild { margin-top: 40px; }
+.artikel-bild img {
+  display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover;
+  border-radius: var(--se-radius-schild); box-shadow: var(--se-schatten);
+}
+.inhalt .weiter-link { margin-top: 56px; }
 
 /* ---------- Bewegung: dezent, einmalig beim Hereinscrollen ---------- */
 @keyframes se-feld { from { transform: scale(0); } to { transform: none; } }
